@@ -1,0 +1,5 @@
+# Python 3.8+; no third-party pip packages are required.
+# tkinter is installed through the operating system, not pip.
+# Debian/Ubuntu: sudo apt install python3-tk
+# Check Tkinter: python3 -m tkinter
+# A graphical desktop session is required.
